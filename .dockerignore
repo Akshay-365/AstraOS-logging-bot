@@ -1,0 +1,17 @@
+# .dockerignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+*.db
+.DS_Store
+*.swp
+*.swo
+*.tmp
+*.bak
+# VS Code + Emacs autosaves
+.vscode/
+*.#*
+#
